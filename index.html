@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+        <meta name="description" content="7 Небо">
+        <meta name="author" content="Александр Переверзев">
+        <link rel = "stylesheet" href= "./sk/css/normalize.css">
+        <link rel = "stylesheet" href= "./sk/css/style.css">
+        <title>7 Пятниц</title>
+    </head>
+    <body class="page">
+        <section class="cont_cond">
+            <span class="display_title">Яндекс</span>
+            <div class="cont_temp">
+                <div class="cont_temp_data">
+                    <span class="title">Температура в помещении</span>
+                    <span class="temp_in_room"><span class="temp_in_room_js">23</span><span class="temp_in_room_title">°С</span></span>
+                </div>
+                <div class="cont_temp_set">
+                    <span class="title">Уставка температуры</span>
+                    <div class="text">
+                        <span class="setnemp">23</span>
+                        <div class="icoDwn"></div>
+                    </div>
+                    <div class="cont3d">
+                        <div class="scrol"></div>
+                        <div class="grad1" style="pointer-events: none"></div>
+                        <div class="grad2" style="pointer-events: none"></div>
+                        <div class="strips" style="pointer-events: none">
+                            <div class="strip-1 border"></div>
+                            <div class="strip-2 border"></div>
+                            <div class="strip-3 border"></div>
+                            <div class="strip-4 border"></div>
+                            <div class="strip-5 border"></div>
+                            <div class="strip-6 border"></div>
+                            <div class="strip-7 border"></div>
+                            <div class="strip-8 border"></div>
+                            <div class="strip-9 border"></div>
+                            <div class="strip-10 border"></div>
+                            <div class="strip-11 border"></div>
+                            <div class="strip-12 border"></div>
+                            <div class="strip-13 border"></div>
+                            <div class="strip-14 border"></div>
+                            <div class="strip-15 border"></div>
+                            <div class="strip-16 border"></div>
+                            <div class="strip-17 border"></div>
+                            <div class="strip-18 border"></div>
+                            <div class="strip-19 border"></div>
+                            
+                            <div class="strip-27 border"></div>
+                            <div class="strip-28 border"></div>
+                            <div class="strip-29 border"></div>
+                            <div class="strip-30 border"></div>
+                            <div class="strip-31 border"></div>
+                            <div class="strip-32 border"></div>
+                            <div class="strip-33 border"></div>
+                            <div class="strip-34 border"></div>
+                            <div class="strip-35 border"></div>
+                            <div class="strip-36 border"></div>
+                            <div class="strip-37 border"></div>
+                            <div class="strip-38 border"></div>
+                            <div class="strip-39 border"></div>
+                            <div class="strip-40 border"></div>
+                            <div class="strip-41 border"></div>
+                            <div class="strip-42 border"></div>
+                            <div class="strip-43 border"></div>
+                            <div class="strip-44 border"></div>
+                            <div class="strip-45 border"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cont_set">
+                <span class="title_set">Управление кондиционером</span>
+                <div class="btm_cont">
+                    <div class="btm_item">
+                        <span class="btm_title">Режим работы</span>
+                        <div class="btn-fan btn-fan_mode"></div>
+                    </div>
+                    <div class="btm_item">
+                        <span class="btm_title">Скорость вент.</span>
+                        <div class="btn-fan btn-fan_speed"></div>
+                    </div>
+                    <div class="btm_item">
+                        <span class="btm_title">Вкл./Выкл.</span>
+                        <div class="btn-fan btn-fan_on-off" data-set="1"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="cont_set">
+                <div class="btm_qrs"><span class="btm_qrs_title" style="pointer-events: none">Управление шторами</span></div>
+                <!-- <div class="btm_info"><span class="btm_info_title" style="pointer-events: none">Инструкция</span></div> -->
+            </div>
+        </section>
+
+        <section class="pop-up pop-up_mode" data-off="1">
+            <div class="pop-up_btm-mode">
+                <span class="title">Выбрать режим работы</span>
+                <div class="pop-up_btm_cont set_mode_js">
+                    <div class="btn-fan" data-set="0"></div>
+                    <div class="btn-fan" data-set="1"></div>
+                    <div class="btn-fan" data-set="2"></div>
+                </div>
+            </div>
+        </section>
+        <section class="pop-up pop-up_speed"  data-off="1">
+            <div class="pop-up_btm-vent">
+                <span class="title">Выбрать скорость вентилятора</span>
+                <div class="pop-up_btm_cont set_speed_js">
+                    <div class="btn-fan" data-set="0"></div>
+                    <div class="btn-fan" data-set="1"></div>
+                    <div class="btn-fan" data-set="2"></div>
+                    <div class="btn-fan" data-set="3"></div>
+                    <div class="btn-fan" data-set="4"></div>
+                </div>
+            </div>
+        </section>
+    <section class="pop-up pop-up_qrs_js">
+      <div class="pop-up_qrs_cont">
+        <span class="title">Управление шторами</span>
+        <div class="qrs_btm_cont qrs_btm_cont_js">
+          <div class="btm_qrs_set btn-fan_act" data-set="1"><span class="btm_qrs_title" style="pointer-events: none">Все шторы</span></div>
+          <div class="btm_qrs_set" data-set="2"><span class="btm_qrs_title" style="pointer-events: none">По одной</span></div>
+        </div>
+        <div class="qrs_input_cont">
+          <div class="qrs__range">
+            <input  class="qrs-input qrs-input1JS" type="range" min="0" max="100" value="50" name="range" step="5">
+          </div>
+          <div class="qrs__range">
+            <input  class="qrs-input qrs-input2JS" type="range" min="0" max="100" value="50" name="range" step="5">
+          </div>
+          <div class="qrs__range">
+            <input  class="qrs-input qrs-input3JS" type="range" min="0" max="100" value="50" name="range" step="5">
+          </div>
+          <div class="qrs__range">
+            <input  class="qrs-input qrs-input4JS" type="range" min="0" max="100" value="50" name="range" step="5">
+          </div>
+          <div class="qrs__range">
+            <input  class="qrs-input qrs-input5JS" type="range" min="0" max="100" value="50" name="range" step="5">
+          </div>
+          <div class="qrs__range">
+            <input  class="qrs-input qrs-input6JS" type="range" min="0" max="100" value="50" name="range" step="5">
+          </div>
+          <div class="qrs_input_cont_oll qrs_input_cont_oll_act">
+            <div class="qrs__range">
+              <input  class="qrs-input qrs-inputOllJS" type="range" min="0" max="100" value="50" name="range" step="5">
+            </div>
+          </div>
+        </div>
+        <div class="cont_set">
+          <div class="btm_cond"><span class="btm_qrs_title" style="pointer-events: none">Управление кондиционером</span></div>
+          <!-- <div class="btm_info"><span class="btm_info_title" style="pointer-events: none">Инструкция</span></div> -->
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="pop-up pop-up_skrin_JS pop-up_on" >
+      <section class="cont_skrin">
+        <!-- <span class="skrin_text">Яндекс</span> -->
+        <span class="skrin_date">xxxxxx</span>
+
+        <div class="cont-sensors_data_temp">
+          <div class="data_title">
+            <img class="data_title_icon" src="./sk/images/TEMP.svg" alt="альтернативный текст">
+
+          </div>
+          <span class="data_temp"><span class="temp__html">26</span><span> ˚C</span><span class="data_temp_title"></span></span>    
+        </div>
+
+
+
+        <div class="cont-sensors_data_RH">
+          <div class="data_title">
+            <img class="data_title_icon" src="./sk/images/RH.svg" alt="альтернативный текст">
+
+          </div>
+          <span class="data_temp"><span class="rh__html">66</span><span class="data_temp_title"> %</span></span>    
+        </div>
+
+
+
+        <div class="cont-sensors_data_co2">
+          <div class="data_title">
+            <img class="data_title_icon" src="./sk/images/CO2.svg" alt="альтернативный текст">
+
+          </div>
+          <span class="data_temp"><span class="co2__html">600</span><span class="data_temp_title"> ppm</span></span>
+        </div>
+
+
+        <img class="arrow_H" src="./sk/images/H.svg" alt="airplane">
+        <img class="arrow_M" src="./sk/images/M.svg" alt="airplane">
+        <img class="arrow_S" src="./sk/images/S.svg" alt="airplane">
+      </section>
+    </section>
+
+     
+
+    <script src="./sk/js/browserMqtt.js"></script>
+    <script src="./sk/js/script.js"></script>
+  </body>
+</html>
